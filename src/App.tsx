@@ -33,7 +33,7 @@ export default function App() {
             text: "Explore Deals",            href: "#features"}}
           secondaryButton={{
             text: "Learn More",            href: "#"}}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CNPhIZITMXoY9ocAmcmrQYl9QP/a-high-quality-professional-photography--1776395410357-6b26b7c3.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CNPhIZITMXoY9ocAmcmrQYl9QP/tmp/github-1776396280491-a15e337e.png"
         />
       </div>
 
