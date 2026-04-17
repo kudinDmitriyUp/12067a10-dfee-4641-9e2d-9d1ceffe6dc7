@@ -100,7 +100,7 @@ export default function HomePage() {
           columns={[
             { title: "Company", items: [{ label: "About", href: "#" }, { label: "Careers", href: "#" }] },
             { title: "Resources", items: [{ label: "Blog", href: "#" }, { label: "Support", href: "#" }] }
-          ]}
+          ],
           copyright="© 2024 PrimeStore. All rights reserved."
           links={[{ label: "Privacy", href: "#" }, { label: "Terms", href: "#" }]}
         />
