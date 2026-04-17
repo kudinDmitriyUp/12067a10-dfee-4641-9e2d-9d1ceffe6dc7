@@ -56,9 +56,9 @@ export default function App() {
           title="Scale and Growth"
           description="Reaching millions of customers worldwide with consistent excellence."
           metrics={[
+            { value: "99%", description: "Satisfied Reviews" },
             { value: "10M+", description: "Happy Customers" },
             { value: "500k", description: "Products Shipped" },
-            { value: "99%", description: "Satisfied Reviews" },
           ]}
         />
       </div>
